@@ -9,6 +9,10 @@ Install the package using pip:
 ```python
 pip install git+https://github.com/Godfather-2000/bulk-qr-client.git@main
 ```
+(or) runnining on local
+```python
+import -e
+```
 ### 2. Generate Labels
 Here is how simple it is to generate and save a professional label PDF directly from your Python script:
 ```python
